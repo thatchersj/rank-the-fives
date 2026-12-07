@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-03-30T11:05:54Z",
+  "generatedAt": "2026-12-07T21:36:14Z",
   "tournaments": {
     "25 K": {
       "tournament": "2025 Kinnaird",
@@ -12206,6 +12206,256 @@
             "S|COOLEY"
           ],
           "raw": "R.Houlden & H.Young beat T.Dunbar & S.Cooley 3-2 (12-15, 12-8, 12-5, 12-14, 15-11)",
+          "round": "F",
+          "roundName": "Final"
+        }
+      ]
+    },
+    "26 L": {
+      "tournament": "2026 London",
+      "year": 2026,
+      "comp": "London",
+      "key": "26 L",
+      "nq": [
+        "AB|BHATTACHARYA",
+        "A|HEALY",
+        "A|LAO",
+        "A|SHETTY",
+        "B|MARSHALL-RICE",
+        "B|MERRETT",
+        "C|BLACKABY",
+        "C|DINMORE",
+        "D|INGRAM",
+        "E|SCOONES",
+        "H|WISEMAN",
+        "J|FORMIGE",
+        "J|LAI",
+        "J|LEVINSON",
+        "J|PRIOR",
+        "J|ROBB",
+        "K|CHOKSI",
+        "L|DRUMMOND",
+        "L|WHITNALL",
+        "M|DAVIS",
+        "M|WIJEYERATNE",
+        "M|WILLIAMS",
+        "N|URMSTON",
+        "T|GALLAGHER",
+        "T|MCELVANEY",
+        "T|SHI",
+        "V|BHIMJIYANI",
+        "Y|LUO"
+      ],
+      "nqTeams": [
+        {
+          "team": "D.Ingram & C.Dinmore",
+          "players": [
+            "D|INGRAM",
+            "C|DINMORE"
+          ]
+        },
+        {
+          "team": "H.Wiseman & J.Prior",
+          "players": [
+            "H|WISEMAN",
+            "J|PRIOR"
+          ]
+        },
+        {
+          "team": "V.Bhimjiyani & T.Gallagher",
+          "players": [
+            "V|BHIMJIYANI",
+            "T|GALLAGHER"
+          ]
+        },
+        {
+          "team": "B.Merrett & E.Scoones",
+          "players": [
+            "B|MERRETT",
+            "E|SCOONES"
+          ]
+        },
+        {
+          "team": "A.Shetty & Y.Luo",
+          "players": [
+            "A|SHETTY",
+            "Y|LUO"
+          ]
+        },
+        {
+          "team": "J.Formige & M.Wijeyeratne",
+          "players": [
+            "J|FORMIGE",
+            "M|WIJEYERATNE"
+          ]
+        },
+        {
+          "team": "Ab.Bhattacharya & C.Blackaby",
+          "players": [
+            "AB|BHATTACHARYA",
+            "C|BLACKABY"
+          ]
+        },
+        {
+          "team": "L.Whitnall & A.Healy",
+          "players": [
+            "L|WHITNALL",
+            "A|HEALY"
+          ]
+        },
+        {
+          "team": "L.Drummond & J.Robb",
+          "players": [
+            "L|DRUMMOND",
+            "J|ROBB"
+          ]
+        },
+        {
+          "team": "J.Levinson & J.Lai",
+          "players": [
+            "J|LEVINSON",
+            "J|LAI"
+          ]
+        },
+        {
+          "team": "M.Davis & B.Marshall-Rice",
+          "players": [
+            "M|DAVIS",
+            "B|MARSHALL-RICE"
+          ]
+        },
+        {
+          "team": "N.Urmston & M.Williams",
+          "players": [
+            "N|URMSTON",
+            "M|WILLIAMS"
+          ]
+        },
+        {
+          "team": "K.Choksi & T.McElvaney",
+          "players": [
+            "K|CHOKSI",
+            "T|MCELVANEY"
+          ]
+        },
+        {
+          "team": "T.Shi & A.Lao",
+          "players": [
+            "T|SHI",
+            "A|LAO"
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "winnerTeam": "R.Houlden & H.Young",
+          "loserTeam": "P.Sathiyamoorthy & A.Agarwal",
+          "score": "3-0 (12-5, 12-6, 12-4)",
+          "winners": [
+            "R|HOULDEN",
+            "H|YOUNG"
+          ],
+          "losers": [
+            "P|SATHIYAMOORTHY",
+            "A|AGARWAL"
+          ],
+          "raw": "R.Houlden & H.Young beat P.Sathiyamoorthy & A.Agarwal 3-0 (12-5, 12-6, 12-4)",
+          "round": "QF",
+          "roundName": "Quarter-Finals"
+        },
+        {
+          "winnerTeam": "J.Toop & G.Wiseman",
+          "loserTeam": "E.Taylor & S.Welti",
+          "score": "3-2 (12-1, 10-12, 7-12, 12-5, 12-9)",
+          "winners": [
+            "J|TOOP",
+            "G|WISEMAN"
+          ],
+          "losers": [
+            "E|TAYLOR",
+            "S|WELTI"
+          ],
+          "raw": "J.Toop & G.Wiseman beat E.Taylor & S.Welti 3-2 (12-1, 10-12, 7-12, 12-5, 12-9)",
+          "round": "QF",
+          "roundName": "Quarter-Finals"
+        },
+        {
+          "winnerTeam": "S.Tailor & C.Plummer",
+          "loserTeam": "A.Abrahams & T.McCahon",
+          "score": "3-0 (12-6, 12-6, 12-6)",
+          "winners": [
+            "S|TAILOR",
+            "C|PLUMMER"
+          ],
+          "losers": [
+            "A|ABRAHAMS",
+            "T|MCCAHON"
+          ],
+          "raw": "S.Tailor & C.Plummer beat A.Abrahams & T.McCahon 3-0 (12-6, 12-6, 12-6)",
+          "round": "QF",
+          "roundName": "Quarter-Finals"
+        },
+        {
+          "winnerTeam": "S.Cooley & T.Dunbar",
+          "loserTeam": "I.Weaver & F.Prickett",
+          "score": "3-0 (12-5, 12-3, 12-2)",
+          "winners": [
+            "S|COOLEY",
+            "T|DUNBAR"
+          ],
+          "losers": [
+            "I|WEAVER",
+            "F|PRICKETT"
+          ],
+          "raw": "S.Cooley & T.Dunbar beat I.Weaver & F.Prickett 3-0 (12-5, 12-3, 12-2)",
+          "round": "QF",
+          "roundName": "Quarter-Finals"
+        },
+        {
+          "winnerTeam": "R.Houlden & H.Young",
+          "loserTeam": "J.Toop & G.Wiseman",
+          "score": "3-0 (12-2, 12-3, 12-2)",
+          "winners": [
+            "R|HOULDEN",
+            "H|YOUNG"
+          ],
+          "losers": [
+            "J|TOOP",
+            "G|WISEMAN"
+          ],
+          "raw": "R.Houlden & H.Young beat J.Toop & G.Wiseman 3-0 (12-2, 12-3, 12-2)",
+          "round": "SF",
+          "roundName": "Semi-Finals"
+        },
+        {
+          "winnerTeam": "S.Cooley & T.Dunbar",
+          "loserTeam": "S.Tailor & C.Plummer",
+          "score": "3-1 (12-1, 13-11, 3-12, 12-9)",
+          "winners": [
+            "S|COOLEY",
+            "T|DUNBAR"
+          ],
+          "losers": [
+            "S|TAILOR",
+            "C|PLUMMER"
+          ],
+          "raw": "S.Cooley & T.Dunbar beat S.Tailor & C.Plummer 3-1 (12-1, 13-11, 3-12, 12-9)",
+          "round": "SF",
+          "roundName": "Semi-Finals"
+        },
+        {
+          "winnerTeam": "R.Houlden & H.Young",
+          "loserTeam": "S.Cooley & T.Dunbar",
+          "score": "3-2 (4-12, 12-9, 11-12, ret)",
+          "winners": [
+            "R|HOULDEN",
+            "H|YOUNG"
+          ],
+          "losers": [
+            "S|COOLEY",
+            "T|DUNBAR"
+          ],
+          "raw": "R.Houlden & H.Young beat S.Cooley & T.Dunbar 3-2 (4-12, 12-9, 11-12, ret)",
           "round": "F",
           "roundName": "Final"
         }
